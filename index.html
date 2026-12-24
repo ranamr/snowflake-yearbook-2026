@@ -2,229 +2,330 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>Snowflake Yearbook 2026 | Snowflake Simplified</title>
+<title>Snowflake Yearbook 2026 | Snowflake Simplified</title>
+<meta name="description" content="Snowflake Yearbook 2026 by Snowflake Simplified. Explore Snowflake data, AI, Cortex, architecture, governance, releases and enterprise platform evolution.">
 
-  <meta name="description" content="An independent Snowflake Yearbook 2026 by Snowflake Simplified , covering data, AI, platform evolution, architecture, governance and enterprise implications.">
+<style>
+:root {
+  --navy: #062b50;
+  --blue: #075985;
+  --cyan: #13c8f4;
+  --light: #f1f8fc;
+  --text: #14283c;
+}
 
-  <style>
-    * {
-      box-sizing: border-box;
-    }
+* { box-sizing: border-box; }
 
-    body {
-      font-family: Arial, Helvetica, sans-serif;
-      max-width: 1000px;
-      margin: 0 auto;
-      padding: 40px 24px;
-      color: #1e293b;
-      background: #f4f8fb;
-      line-height: 1.7;
-    }
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--light);
+  color: var(--text);
+  line-height: 1.7;
+}
 
-    .hero {
-      background: linear-gradient(135deg, #073763, #087eae);
-      color: white;
-      padding: 55px 40px;
-      border-radius: 16px;
-      margin-bottom: 30px;
-    }
+.container {
+  max-width: 1180px;
+  margin: auto;
+  padding: 30px 24px;
+}
 
-    .hero h1 {
-      font-size: 42px;
-      margin: 0 0 12px;
-      line-height: 1.2;
-    }
+.hero {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(125deg, #04264a, #075b8b 65%, #0787b5);
+  color: white;
+  border-radius: 18px;
+  padding: 60px 48px;
+}
 
-    .hero h2 {
-      font-size: 22px;
-      font-weight: normal;
-      margin: 0 0 22px;
-    }
+.brand {
+  font-size: 17px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #8cecff;
+  font-weight: bold;
+}
 
-    .brand {
-      font-size: 14px;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      opacity: 0.9;
-    }
+.hero h1 {
+  font-size: clamp(38px, 6vw, 66px);
+  line-height: 1.12;
+  margin: 28px 0 16px;
+}
 
-    .edition {
-      font-size: 14px;
-      opacity: 0.85;
-    }
+.hero h1 span { color: var(--cyan); }
 
-    .content {
-      background: white;
-      padding: 35px;
-      border-radius: 14px;
-      box-shadow: 0 4px 20px rgba(0,0,0,0.05);
-      margin-bottom: 25px;
-    }
+.subtitle {
+  font-size: clamp(20px, 3vw, 30px);
+  max-width: 780px;
+  line-height: 1.4;
+}
 
-    h3 {
-      color: #075985;
-      margin-top: 0;
-    }
+.tagline {
+  font-size: 18px;
+  color: #d8f4ff;
+  margin-top: 28px;
+}
 
-    .links {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 16px;
-      margin-top: 25px;
-    }
+.edition {
+  font-size: 14px;
+  color: #b9dff0;
+  margin-top: 30px;
+}
 
-    .link-card {
-      display: block;
-      padding: 22px;
-      border: 1px solid #dbeafe;
-      border-radius: 10px;
-      text-decoration: none;
-      background: #f8fcff;
-      color: #075985;
-      transition: 0.2s;
-    }
+.topics {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 12px;
+  margin: 24px 0;
+}
 
-    .link-card:hover {
-      background: #e0f2fe;
-      transform: translateY(-2px);
-    }
+.topic {
+  text-align: center;
+  background: white;
+  border: 1px solid #d7eaf5;
+  padding: 18px 10px;
+  border-radius: 12px;
+  color: #075985;
+  font-size: 14px;
+  font-weight: bold;
+}
 
-    .link-card strong {
-      display: block;
-      font-size: 17px;
-      margin-bottom: 6px;
-    }
+.topic .icon {
+  display: block;
+  font-size: 27px;
+  margin-bottom: 8px;
+}
 
-    .link-card span {
-      font-size: 14px;
-      color: #475569;
-    }
+.section {
+  background: white;
+  padding: 38px;
+  border-radius: 16px;
+  margin: 26px 0;
+  box-shadow: 0 5px 20px rgba(0, 45, 85, 0.05);
+}
 
-    .footer {
-      text-align: center;
-      color: #64748b;
-      font-size: 13px;
-      margin-top: 30px;
-    }
+.section h2 {
+  color: var(--blue);
+  margin-top: 0;
+  font-size: 28px;
+}
 
-    @media (max-width: 650px) {
-      .hero {
-        padding: 35px 25px;
-      }
+.lead {
+  font-size: 20px;
+  font-weight: bold;
+  color: #075985;
+}
 
-      .hero h1 {
-        font-size: 32px;
-      }
+.quote {
+  border-left: 5px solid var(--cyan);
+  padding: 18px 24px;
+  background: #effaff;
+  margin: 25px 0;
+  font-size: 21px;
+  color: #075985;
+  font-weight: bold;
+}
 
-      .links {
-        grid-template-columns: 1fr;
-      }
+.explore {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
 
-      .content {
-        padding: 25px;
-      }
-    }
-  </style>
+.card {
+  display: block;
+  background: #f8fcff;
+  border: 1px solid #d5eaf6;
+  border-radius: 12px;
+  padding: 24px;
+  text-decoration: none;
+  color: var(--text);
+  transition: 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  border-color: var(--cyan);
+  box-shadow: 0 8px 22px #0b79a51a;
+}
+
+.card h3 {
+  margin: 0 0 10px;
+  color: #075985;
+  font-size: 19px;
+}
+
+.card p {
+  font-size: 14px;
+  margin: 0;
+  color: #526579;
+}
+
+.cta {
+  display: inline-block;
+  background: var(--cyan);
+  color: #03294a;
+  padding: 13px 24px;
+  border-radius: 8px;
+  font-weight: bold;
+  text-decoration: none;
+  margin-top: 15px;
+}
+
+.cta:hover { background: #7de6ff; }
+
+.footer {
+  text-align: center;
+  color: #637b90;
+  font-size: 13px;
+  padding: 30px 15px;
+}
+
+.footer strong { color: #075985; }
+
+@media (max-width: 800px) {
+  .topics { grid-template-columns: repeat(3, 1fr); }
+  .explore { grid-template-columns: repeat(2, 1fr); }
+  .hero { padding: 38px 28px; }
+}
+
+@media (max-width: 520px) {
+  .explore { grid-template-columns: 1fr; }
+  .topics { grid-template-columns: repeat(2, 1fr); }
+  .section { padding: 25px; }
+}
+</style>
 </head>
 
 <body>
 
-  <header class="hero">
-    <div class="brand">Snowflake Simplified · SSVI</div>
+<div class="container">
 
-    <h1>Snowflake Yearbook 2026</h1>
+<header class="hero">
+  <div class="brand">❄ Snowflake Simplified · SSVI</div>
 
-    <h2>
-      The Annual Record of Snowflake's Data, AI &amp; Platform Evolution
-    </h2>
+  <h1>Snowflake<br>Yearbook <span>2026</span></h1>
 
-    <p>
-      One year. One platform. The innovations, releases, and shifts
-      shaping Snowflake.
-    </p>
+  <div class="subtitle">
+    The Annual Record of Snowflake's Data, AI &amp; Platform Evolution
+  </div>
 
-    <p class="edition">
-      Independent publication · 2026 Edition · Editorial cut-off: 25 December 2026
-    </p>
-  </header>
+  <p class="tagline">
+    One year. One platform. The innovations, releases, and shifts shaping Snowflake.
+  </p>
 
-  <section class="content">
-    <h3>About the Yearbook</h3>
+  <p class="edition">
+    Independent publication · 2026 Edition · Editorial cut-off: 25 December 2026
+  </p>
 
-    <p>
-      Snowflake Yearbook 2026 is an independently researched annual
-      reference covering selected developments across Snowflake's
-      data platform, AI capabilities, engineering, governance,
-      security and application ecosystem.
-    </p>
+  <a class="cta" href="yearbook.html">Explore the Yearbook →</a>
+</header>
 
-    <p>
-      Designed for data architects, engineers, developers, platform
-      owners and technology leaders, it connects product evolution
-      with architecture decisions, enterprise implementation
-      considerations and practical implications.
-    </p>
+<div class="topics">
+  <div class="topic"><span class="icon">🚀</span>Innovations &amp; Releases</div>
+  <div class="topic"><span class="icon">🏗️</span>Architecture Patterns</div>
+  <div class="topic"><span class="icon">🤖</span>AI &amp; Cortex</div>
+  <div class="topic"><span class="icon">🛡️</span>Security &amp; Governance</div>
+  <div class="topic"><span class="icon">☁️</span>Platform Evolution</div>
+  <div class="topic"><span class="icon">📊</span>Industry Insights</div>
+</div>
 
-    <p>
-      This is a curated yearbook, not a replacement for Snowflake's
-      complete release archive. Always consult the linked official
-      documentation to confirm availability, regional support,
-      edition requirements and implementation details.
-    </p>
-  </section>
+<section class="section">
+  <h2>One Year. One Platform. A Year of Transformation.</h2>
 
-  <section class="content">
-    <h3>Explore the Yearbook</h3>
+  <p class="lead">
+    Snowflake is evolving rapidly—from a cloud data platform into a connected
+    ecosystem for data engineering, AI, analytics, application development,
+    and enterprise intelligence.
+  </p>
 
-    <div class="links">
+  <p><strong>Snowflake Yearbook 2026 captures that evolution.</strong></p>
 
-      <a class="link-card" href="yearbook.html">
-        <strong>Read the Yearbook</strong>
-        <span>Browse the complete web edition.</span>
-      </a>
+  <p>
+    Published by Snowflake Simplified (SSVI), this independent annual reference
+    brings together selected product developments, innovations, and architectural
+    shifts from across 2026—and explores what they mean beyond the release announcement.
+  </p>
 
-      <a class="link-card" href="yearbook.md">
-        <strong>Markdown Edition</strong>
-        <span>Read the source manuscript.</span>
-      </a>
+  <div class="quote">
+    What changed? Why does it matter? And how can technology teams put it into practice?
+  </div>
 
-      <a class="link-card" href="release-catalogue.csv">
-        <strong>Release Catalogue · CSV</strong>
-        <span>Explore and filter the release dataset.</span>
-      </a>
+  <p>
+    This is more than a list of new features. It connects product evolution with
+    architecture decisions, enterprise implementation considerations, governance,
+    engineering practices, and practical insights.
+  </p>
 
-      <a class="link-card" href="release-catalogue.xlsx">
-        <strong>Release Catalogue · Excel</strong>
-        <span>Download the spreadsheet edition.</span>
-      </a>
+  <p>
+    Built for architects, engineers, developers, platform owners, and technology
+    leaders, the Yearbook is designed to help you discover, understand, plan, and build.
+  </p>
+</section>
 
-      <a class="link-card" href="SOURCES.md">
-        <strong>Sources &amp; References</strong>
-        <span>Explore official documentation and source references.</span>
-      </a>
+<section class="section">
+  <h2>Explore the Yearbook</h2>
 
-      <a class="link-card" href="editorial-themes.md">
-        <strong>Editorial Themes</strong>
-        <span>Discover the broader architectural and industry themes.</span>
-      </a>
+  <div class="explore">
 
-    </div>
-  </section>
+    <a class="card" href="yearbook.html">
+      <h3>📘 Read the Yearbook</h3>
+      <p>Browse the full web edition and explore Snowflake's 2026 evolution.</p>
+    </a>
 
-  <footer class="footer">
-    <p>
-      Snowflake Yearbook 2026 · Snowflake Simplified (SSVI)
-    </p>
+    <a class="card" href="yearbook.md">
+      <h3>📝 Markdown Edition</h3>
+      <p>Read the complete manuscript in its source format.</p>
+    </a>
 
-    <p>
-      Independent editorial publication. Snowflake is a trademark
-      of Snowflake Inc. This publication is not affiliated with
-      or endorsed by Snowflake Inc.
-    </p>
-  </footer>
+    <a class="card" href="release-catalogue.csv">
+      <h3>📊 Release Catalogue · CSV</h3>
+      <p>Explore, search, and filter the curated release dataset.</p>
+    </a>
 
+    <a class="card" href="release-catalogue.xlsx">
+      <h3>📗 Release Catalogue · Excel</h3>
+      <p>Download the spreadsheet edition for analysis and reference.</p>
+    </a>
+
+    <a class="card" href="SOURCES.md">
+      <h3>🔗 Sources &amp; References</h3>
+      <p>Consult official documentation and source references.</p>
+    </a>
+
+    <a class="card" href="editorial-themes.md">
+      <h3>💡 Editorial Themes</h3>
+      <p>Discover the architecture, implementation, and industry themes.</p>
+    </a>
+
+  </div>
+</section>
+
+<section class="section">
+  <h2>Independent. Curated. Built for the Community.</h2>
+
+  <p>
+    Snowflake Yearbook 2026 is an independent editorial publication by
+    Snowflake Simplified (SSVI). It is a curated annual reference and
+    not a replacement for Snowflake's complete release archive.
+  </p>
+
+  <p>
+    Always consult official Snowflake documentation to confirm feature
+    availability, regional support, edition requirements, and implementation details.
+  </p>
+</section>
+
+<footer class="footer">
+  <strong>Snowflake Yearbook 2026 · Snowflake Simplified (SSVI)</strong>
+  <p>Learn · Explore · Build</p>
+  <p>Independent editorial publication. Snowflake is a trademark of Snowflake Inc.</p>
+</footer>
+
+</div>
 </body>
 </html>
