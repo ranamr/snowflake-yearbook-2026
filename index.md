@@ -5,13 +5,13 @@
 
 > One year. One platform. Simplified explanations, architecture implications, enterprise patterns, and an independent view of what Snowflake’s changes mean.
 
-### Start reading
+## Read the Yearbook
 
-- **[Read the Yearbook](docs/yearbook.md)** — editorial overview and selected feature highlights
-- **[2026 Release Catalogue](data/release-catalogue.csv)** — dated entries, status, area, source URLs, and editorial tracking
-- **[Download Excel Catalogue](data/release-catalogue.xlsx)** — sortable research workbook
-- **[Editorial Themes](research/editorial-themes.md)** — ten cross-platform themes and enterprise implications
-- **[Methodology & Sources](SOURCES.md)** — definitions, caveats, and official archives
+- [Read the Yearbook online](docs/yearbook.html)
+- [Explore the 2026 release catalogue (CSV)](data/release-catalogue.csv)
+- [Download the release catalogue (Excel)](data/release-catalogue.xlsx)
+- [Read the editorial themes and enterprise implications](research/editorial-themes.html)
+- [Research methodology, status definitions, and source archive](SOURCES.html)
 
 ## The year in one sentence
 
@@ -19,14 +19,14 @@ Snowflake's 2026 product story increasingly connects governed data, AI agents, s
 
 ## SSVI themes woven through the Yearbook
 
-- What’s New, Simplified — clear explanations of meaningful product changes.
-- Architecture & Design Decisions — what changed and when a capability may fit.
-- Enterprise Patterns — implementation approaches and system-level implications.
-- Governance & Security — trust, access, policy, and operational controls.
-- AI & Cortex — agents, semantic context, AI development, and enterprise adoption.
-- Performance & Cost Optimisation — efficiency, workload choices, and consumption management.
-- Build & Deploy — repeatable development, automation, and production readiness.
-- The SSVI Perspective — independent analysis, maturity, trade-offs, and questions to ask.
+- **What’s New, Simplified** — clear explanations of meaningful product changes.
+- **Architecture & Design Decisions** — what changed and when a capability may fit.
+- **Enterprise Patterns** — implementation approaches and system-level implications.
+- **Governance & Security** — trust, access, policy, and operational controls.
+- **AI & Cortex** — agents, semantic context, AI development, and enterprise adoption.
+- **Performance & Cost Optimisation** — efficiency, workload choices, and consumption management.
+- **Build & Deploy** — repeatable development, automation, and production readiness.
+- **The SSVI Perspective** — independent analysis, maturity, trade-offs, and questions to ask.
 
 ## Ten product themes to watch
 
@@ -41,6 +41,6 @@ Snowflake's 2026 product story increasingly connects governed data, AI agents, s
 9. Snowflake expands into application and operational workloads.
 10. Enterprise operations become more integrated.
 
-**Editorial note:** This is an independent, curated yearbook—not a complete inventory of every 2026 release and not an official Snowflake publication. Release status, regional availability, edition requirements, and production suitability must be checked against the linked official documentation.
+> **Editorial note:** This is an independent, curated yearbook—not a complete inventory of every 2026 release and not an official Snowflake publication. Release status, regional availability, edition requirements, and production suitability must be checked against the linked official documentation.
 
-[Read the full Yearbook →](docs/yearbook.md)
+[Read the full Yearbook →](docs/yearbook.html)
