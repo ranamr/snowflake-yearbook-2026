@@ -6,17 +6,17 @@
 
 A curated record of Snowflake's 2026 evolution, written through the Snowflake Simplified (SSVI) lens: explain the change clearly, identify the architectural decision it creates, show the enterprise implications, and separate product facts from independent analysis.
 
-The Yearbook is not simply a feature list. It connects release developments to practical questions architects, engineers, platform owners, and leaders need to answer.
+The Yearbook connects release developments to practical questions architects, engineers, platform owners, and leaders need to answer.
 
 ---
 
 ## Read the Yearbook
 
-- [Read the Yearbook online](yearbook)
-- [Explore the 2026 release catalogue (CSV)](release-catalogue.csv)
-- [Download the release catalogue (Excel)](release-catalogue.xlsx)
-- [Read the editorial themes and enterprise implications](editorial-themes)
-- [Research methodology, status definitions, and source archive](SOURCES)
+- [Read the Yearbook online](https://github.com/ranamr/snowflake-yearbook-2026/blob/main/yearbook.md)
+- [Explore the 2026 release catalogue (CSV)](https://github.com/ranamr/snowflake-yearbook-2026/blob/main/release-catalogue.csv)
+- [Download the release catalogue (Excel)](https://github.com/ranamr/snowflake-yearbook-2026/blob/main/release-catalogue.xlsx)
+- [Read editorial themes and enterprise implications](https://github.com/ranamr/snowflake-yearbook-2026/blob/main/editorial-themes.md)
+- [Research methodology, status definitions, and source archive](https://github.com/ranamr/snowflake-yearbook-2026/blob/main/SOURCES.md)
 
 ---
 
