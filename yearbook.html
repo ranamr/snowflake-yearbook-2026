@@ -1,0 +1,484 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Snowflake Yearbook 2026 | SSVI</title><style>
+body{font-family:Arial,sans-serif;line-height:1.6;color:#1d2939;max-width:1100px;margin:35px auto;padding:0 24px}h1,h2,h3{color:#0b4c70}h1{font-size:2.4em;border-bottom:3px solid #29a6c7;padding-bottom:14px}h2{margin-top:2em;border-bottom:1px solid #d7e4eb;padding-bottom:7px}blockquote{border-left:4px solid #29a6c7;padding:8px 16px;background:#f1f8fb}table{border-collapse:collapse;width:100%;font-size:12px;display:block;overflow-x:auto}th{background:#eaf3f7}td,th{border:1px solid #d7e4eb;padding:7px;vertical-align:top}a{color:#087ca4}@media print{body{max-width:none;margin:0;font-size:9pt}}</style></head><body><h1>Snowflake Yearbook 2026</h1>
+<h2>The Annual Record of Snowflake’s Data, AI &amp; Platform Evolution</h2>
+<p><strong>An independent publication by Snowflake Simplified (SSVI)</strong>  </p>
+<p><strong>Edition:</strong> 2026 | <strong>Editorial cut-off:</strong> 25 December 2026</p>
+<blockquote>One year. One platform. The innovations, releases, and shifts shaping Snowflake.</blockquote>
+<p>---</p>
+<h2>About this yearbook</h2>
+<p>Snowflake Yearbook 2026 is an independently researched annual reference to selected developments across Snowflake’s data, AI, engineering, governance, and application platform.</p>
+<p>It is written for data architects, engineers, developers, platform owners, and technology leaders who want a concise record of what changed—and why it matters.</p>
+<p>This is a curated yearbook, not a replacement for Snowflake’s full release archive. Each item should be checked against its linked release note before implementation. Availability can vary by cloud, region, edition, and account.</p>
+<h3>How to read the entries</h3>
+<ul>
+<li>**GA** — Generally Available, as stated in the linked Snowflake release note.</li>
+<li>**Preview** — Preview status as stated in the linked release note; production suitability and availability may be limited.</li>
+<li>**Announcement** — Publicly announced direction or product, not necessarily a generally available capability.</li>
+<li>**Platform impact** — A short explanation of the practical significance, not a claim that every workload benefits.</li>
+</ul>
+<p>---</p>
+<h1>1. Enterprise AI Moves from Chat to Work</h1>
+<h2>Snowflake CoCo: AI agent for data teams</h2>
+<p>Snowflake’s CoCo direction extends AI assistance beyond isolated code completion into data engineering, analysis, development, and multi-step work. The product story increasingly centers on an agent that can help plan and carry out engineering tasks within Snowflake workflows.</p>
+<p><strong>Why it matters:</strong> The development experience is shifting from “generate a snippet” toward “help complete a task,” making review, permissions, context, and observability essential parts of the workflow.</p>
+<p><strong>Official reference:</strong> <a href="https://docs.snowflake.com/en/release-notes/all-release-notes">Snowflake release notes</a></p>
+<h2>Snowflake CoWork: Agent for knowledge workers</h2>
+<p>CoWork extends enterprise AI into everyday knowledge work, helping users ask questions about business information and work with data through a more natural agent experience.</p>
+<p><strong>Why it matters:</strong> Enterprise AI adoption is no longer limited to data specialists. Business context, access control, and trusted definitions become central when agents serve a wider audience.</p>
+<p><strong>Official reference:</strong> <a href="https://www.snowflake.com/en/news/press-releases/expedition-2026-business-ontology-ai-gateway/">Snowflake Expedition 2026: trusted AI agents</a></p>
+<h2>Agents, tools, and MCP connections</h2>
+<p>Snowflake’s agent platform is increasingly built around tools and connected systems. The release archive documents support for tools in CoCo and Cortex Agents, Cortex AI Gateway tools, and long-running tool calls that can be backgrounded.</p>
+<p><strong>Why it matters:</strong> Agents become useful when they can act through governed tools—not just produce text. Tool permissions, traceability, and safe execution become architectural concerns.</p>
+<p><strong>Official reference:</strong> <a href="https://docs.snowflake.com/en/release-notes/all-release-notes">Snowflake release notes</a></p>
+<h2>Cortex Agents for Slack</h2>
+<p><strong>Status:</strong> Preview (December 2026 release archive)</p>
+<p>Snowflake documented Cortex Agents for Slack, bringing agent interactions into a collaboration environment where teams already communicate and work.</p>
+<p><strong>Why it matters:</strong> This is another step toward meeting users inside their existing workflow rather than requiring every interaction to start in a data console.</p>
+<p><strong>Official reference:</strong> <a href="https://docs.snowflake.com/en/release-notes/all-release-notes">Snowflake release notes</a></p>
+<p>---</p>
+<h1>2. Business Context Becomes an AI Foundation</h1>
+<h2>Cortex Sense</h2>
+<p><strong>Status:</strong> Preview (9 December 2026)</p>
+<p>Cortex Sense brings together business knowledge from semantic views, query history, dbt models, dashboards, and documentation to help CoCo and Cortex Agents answer questions using an organization’s existing context.</p>
+<p><strong>Why it matters:</strong> Enterprise AI needs more than access to tables. It needs the definitions, relationships, and usage patterns that make data meaningful to the business.</p>
+<p><strong>Official reference:</strong> <a href="https://docs.snowflake.com/en/release-notes/all-release-notes">Cortex Sense release note</a></p>
+<h2>Semantic views: reusable business definitions</h2>
+<p>Snowflake continued evolving semantic views as a structured way to represent business concepts, dimensions, measures, and relationships for analytics and AI.</p>
+<p>December’s release archive lists composable semantic views and caller’s-rights semantic views in Preview.</p>
+<p><strong>Why it matters:</strong> Reusable business meaning can reduce duplicated logic across dashboards, queries, and AI applications—provided definitions are governed and maintained.</p>
+<p><strong>Official reference:</strong> <a href="https://docs.snowflake.com/en/release-notes/all-release-notes">Snowflake release notes</a></p>
+<h2>Semantic View Autopilot from BI assets</h2>
+<p>Snowflake documented preview support for creating semantic views from connected dashboards and from Looker explores ingested through Horizon Catalog connectors.</p>
+<p><strong>Why it matters:</strong> Existing BI models can become a starting point for a shared semantic layer, potentially reducing manual modeling effort.</p>
+<p><strong>Status:</strong> Preview, December 2026  </p>
+<p><strong>Official reference:</strong> <a href="https://docs.snowflake.com/en/release-notes/all-release-notes">Snowflake release notes</a></p>
+<h2>Business Ontology in Horizon Context</h2>
+<p>Snowflake announced Business Ontology as a capability within Horizon Context for approving official business definitions and linking them to underlying data objects.</p>
+<p><strong>Why it matters:</strong> A shared, owned definition of business concepts can help keep analytics and agent answers consistent across tools.</p>
+<p><strong>Status:</strong> Announced at Expedition 2026; verify current availability in official documentation.  </p>
+<p><strong>Official reference:</strong> <a href="https://www.snowflake.com/en/news/press-releases/expedition-2026-business-ontology-ai-gateway/">Snowflake Expedition 2026 announcement</a></p>
+<p>---</p>
+<h1>3. AI Models, Functions, and Multimodal Data</h1>
+<h2>A broader Cortex model portfolio</h2>
+<p>Snowflake’s 2026 release archive records frequent additions and updates to models available through Cortex AI services. Model availability and supported interfaces vary by release and region.</p>
+<p><strong>Why it matters:</strong> Organizations can choose models for different workloads, but need a clear approach to evaluation, cost, privacy, and model lifecycle management.</p>
+<p><strong>Official reference:</strong> <a href="https://docs.snowflake.com/en/release-notes/all-release-notes">All Snowflake release notes</a></p>
+<h2>AI_EXTRACT improvements</h2>
+<p><strong>Status:</strong> GA (10 December 2026)</p>
+<p>Snowflake made the AI_EXTRACT accuracy improvements previously introduced in Preview generally available.</p>
+<p><strong>Why it matters:</strong> Document extraction is a practical bridge between unstructured business information and analytics, applications, and AI workflows.</p>
+<p><strong>Official reference:</strong> <a href="https://docs.snowflake.com/en/release-notes/all-release-notes">Snowflake release notes</a></p>
+<h2>AI Function development and lifecycle management</h2>
+<p>Snowflake documented generally available support for defining AI functions declaratively in DCM Projects, bringing them into a managed deployment lifecycle.</p>
+<p><strong>Status:</strong> GA (3 December 2026)</p>
+<p><strong>Why it matters:</strong> AI functions can be treated more like managed software assets—with versioning, deployment practices, and repeatable configuration—instead of one-off SQL experimentation.</p>
+<p><strong>Official reference:</strong> <a href="https://docs.snowflake.com/en/release-notes/all-release-notes">Snowflake release notes</a></p>
+<h2>AI_TRANSCRIBE and multimodal workloads</h2>
+<p>Snowflake’s 2026 releases include continued updates to audio transcription and AI capabilities for different content types. Individual model and input capabilities have separate availability and service requirements.</p>
+<p><strong>Why it matters:</strong> Audio, documents, images, and video can become data sources for enterprise workflows, but need careful evaluation of accuracy, provenance, and cost.</p>
+<p><strong>Official reference:</strong> <a href="https://docs.snowflake.com/en/release-notes/all-release-notes">Snowflake release notes</a></p>
+<p>---</p>
+<h1>4. AI Governance, Observability, and Cost</h1>
+<h2>Cortex AI Gateway</h2>
+<p>Snowflake positions Cortex AI Gateway as a common control point for agent and model connections, with governance, routing, and consumption management.</p>
+<p><strong>Why it matters:</strong> As enterprises move from pilots to many agents and applications, a central view of model access, policies, reliability, and spend becomes increasingly important.</p>
+<p><strong>Official reference:</strong> <a href="https://www.snowflake.com/en/news/press-releases/expedition-2026-business-ontology-ai-gateway/">Snowflake Expedition 2026: Business Ontology and AI Gateway</a></p>
+<h2>Dynamic model routing</h2>
+<p>Snowflake announced dynamic model routing in August 2026, describing automatic selection of models based on factors such as task needs, quality, speed, preferences, and cost.</p>
+<p><strong>Why it matters:</strong> Routing simpler work to more efficient models and complex work to stronger models can help manage inference economics—but requires measurement and quality validation.</p>
+<p><strong>Official reference:</strong> <a href="https://www.snowflake.com/en/news/press-releases/snowflake-unlocks-better-ai-economics-dynamic-model-routing/">Snowflake dynamic model routing announcement</a></p>
+<h2>AI usage, quotas, and cost controls</h2>
+<p>Snowflake’s 2026 release archive includes additional usage tracking and consumption controls across AI and agent experiences.</p>
+<p><strong>Why it matters:</strong> AI governance is not complete without cost attribution, quotas, and visibility into who or what is consuming resources.</p>
+<p><strong>Official reference:</strong> <a href="https://docs.snowflake.com/en/release-notes/all-release-notes">Snowflake release notes</a></p>
+<h2>Trace analytics for Cortex AI Gateway</h2>
+<p><strong>Status:</strong> Preview (November 2026)</p>
+<p>Trace analytics provides visibility into model usage, reliability, MCP tool calls, and sessions through gateway trace data.</p>
+<p><strong>Why it matters:</strong> Agent observability must include the model and the tools it invokes—not only the final answer shown to a user.</p>
+<p><strong>Official reference:</strong> <a href="https://docs.snowflake.com/en/release-notes/preview-features">Snowflake preview features</a></p>
+<p>---</p>
+<h1>5. Data Governance and Security</h1>
+<h2>Tag-based data protection policies</h2>
+<p><strong>Status:</strong> GA (10 December 2026)</p>
+<p>Snowflake made tag-based data protection policies generally available, enabling policies to be associated with tags and applied to tagged objects.</p>
+<p><strong>Why it matters:</strong> Tag-driven policy application can make protection more consistent and scalable across large data estates.</p>
+<p><strong>Official reference:</strong> <a href="https://docs.snowflake.com/en/release-notes/all-release-notes">Snowflake release notes</a></p>
+<h2>Tokenization policies</h2>
+<p><strong>Status:</strong> GA (10 December 2026)</p>
+<p>Tokenization policies support tokenizing sensitive values during ingestion so original values are not written into protected tables.</p>
+<p><strong>Why it matters:</strong> Protection closer to ingestion can reduce downstream exposure and simplify sensitive-data handling patterns.</p>
+<p><strong>Official reference:</strong> <a href="https://docs.snowflake.com/en/release-notes/all-release-notes">Snowflake release notes</a></p>
+<h2>AI mode for sensitive data classification</h2>
+<p><strong>Status:</strong> GA (7 December 2026)</p>
+<p>Snowflake made AI mode for sensitive data classification generally available, with support for models in AWS and Azure regions.</p>
+<p><strong>Why it matters:</strong> AI-assisted classification can help teams discover sensitive information at scale, while classification outputs still need validation and policy governance.</p>
+<p><strong>Official reference:</strong> <a href="https://docs.snowflake.com/en/release-notes/all-release-notes">Snowflake release notes</a></p>
+<h2>Temporary role grants</h2>
+<p><strong>Status:</strong> GA (1 December 2026)</p>
+<p>Temporary role grants provide time-limited role access for users.</p>
+<p><strong>Why it matters:</strong> Temporary privilege can support more disciplined access workflows and reduce unnecessary long-lived grants.</p>
+<p><strong>Official reference:</strong> <a href="https://docs.snowflake.com/en/release-notes/all-release-notes">Snowflake release notes</a></p>
+<p>---</p>
+<h1>6. Open Data and Lakehouse Interoperability</h1>
+<h2>Horizon Catalog and open governance</h2>
+<p>Snowflake’s Horizon Catalog strategy continued to expand governance and discovery across Snowflake and external data environments.</p>
+<p><strong>Why it matters:</strong> Enterprise data increasingly spans multiple engines, formats, and platforms. Governance and context need to travel across that landscape.</p>
+<p><strong>Official reference:</strong> <a href="https://www.snowflake.com/en/news/press-releases/snowflake-pioneers-new-open-framework-for-interoperable-enterprise-data-and-ai/">Snowflake open framework for interoperable enterprise data and AI</a></p>
+<h2>Apache Iceberg and external engines</h2>
+<p>Snowflake’s 2026 release archive records continued Iceberg development and external engine access capabilities. Check each release note for table type, region, engine, and status requirements.</p>
+<p><strong>Why it matters:</strong> Open table formats can broaden data access and reduce dependence on a single processing engine, while introducing new operational and governance considerations.</p>
+<p><strong>Official reference:</strong> <a href="https://docs.snowflake.com/en/release-notes/all-release-notes">Snowflake release notes</a></p>
+<h2>Parquet Direct</h2>
+<p><strong>Status:</strong> Preview (October 2026)</p>
+<p>Parquet Direct allows querying Apache Parquet files in a data lake in place through read-only Apache Iceberg tables, with schema and Hive partition inference and event-driven auto-refresh.</p>
+<p><strong>Why it matters:</strong> It offers a path to query external Parquet data without first loading it into conventional managed tables.</p>
+<p><strong>Official reference:</strong> <a href="https://docs.snowflake.com/en/release-notes/preview-features">Snowflake preview features</a></p>
+<p>---</p>
+<h1>7. Data Engineering and Platform Evolution</h1>
+<h2>Dynamic Tables: faster SCD Type 2 pipelines</h2>
+<p>Snowflake documented a December improvement for supported Dynamic Table definitions using top-level LEAD or LAG window functions. Incremental refresh can reuse stored values to reduce refresh work.</p>
+<p><strong>Why it matters:</strong> Historical change tracking is a common warehouse pattern; reducing incremental refresh work can improve pipeline efficiency for supported designs.</p>
+<p><strong>Official reference:</strong> <a href="https://docs.snowflake.com/en/release-notes/performance-improvements-2026">2026 performance improvements</a></p>
+<h2>Dynamic Tables: DISTINCT refresh optimization</h2>
+<p>Snowflake documented an October optimization for supported top-level DISTINCT definitions, reusing stored values during incremental refresh.</p>
+<p><strong>Why it matters:</strong> Incremental pipelines can avoid repeating work when the definition matches supported optimization patterns.</p>
+<p><strong>Official reference:</strong> <a href="https://docs.snowflake.com/en/release-notes/performance-improvements-2026">2026 performance improvements</a></p>
+<h2>Snowpark Container Services GPU_R4K</h2>
+<p><strong>Status:</strong> GA (8 December 2026, AWS)</p>
+<p>Snowflake made the GPU_R4K instance family generally available for Snowpark Container Services on AWS. The release note describes workloads including model serving, batch inference, smaller and mid-sized LLM inference or fine-tuning, and embedding generation.</p>
+<p><strong>Why it matters:</strong> GPU-backed compute expands the options for AI workloads that need specialized infrastructure inside Snowflake’s platform environment.</p>
+<p><strong>Official reference:</strong> <a href="https://docs.snowflake.com/en/release-notes/all-release-notes">Snowflake release notes</a></p>
+<h2>Materialized virtual columns</h2>
+<p><strong>Status:</strong> GA (11 December 2026)</p>
+<p>Materialized virtual columns store expression-derived values when rows are written, allowing queries to read stored results rather than recompute expressions each time.</p>
+<p><strong>Why it matters:</strong> For suitable workloads, this can reduce repeated expression evaluation and improve query efficiency.</p>
+<p><strong>Official reference:</strong> <a href="https://docs.snowflake.com/en/release-notes/all-release-notes">Snowflake release notes</a></p>
+<h2>Optima Clustering</h2>
+<p><strong>Status:</strong> GA (4 December 2026)</p>
+<p>Automatic clustering key selection extends Snowflake’s workload-aware optimization capabilities.</p>
+<p><strong>Why it matters:</strong> It can help reduce manual physical-design tuning, though impact remains workload-specific.</p>
+<p><strong>Official reference:</strong> <a href="https://docs.snowflake.com/en/release-notes/all-release-notes">Snowflake release notes</a></p>
+<p>---</p>
+<h1>8. Application and Developer Platform</h1>
+<h2>Snowflake App Runtime in Native Apps</h2>
+<p><strong>Status:</strong> Preview (4 December 2026)</p>
+<p>Providers can package a serverless Snowflake App Runtime app with a Native App and use it as the app’s default UI.</p>
+<p><strong>Why it matters:</strong> Native Apps can move toward richer application experiences with less infrastructure management for the provider.</p>
+<p><strong>Official reference:</strong> <a href="https://docs.snowflake.com/en/release-notes/all-release-notes">Snowflake release notes</a></p>
+<h2>Streamlit over private connectivity</h2>
+<p><strong>Status:</strong> GA (14 December 2026)</p>
+<p>Snowflake documented embedding Streamlit in Snowflake apps in external pages over private connectivity.</p>
+<p><strong>Why it matters:</strong> Organizations with private network requirements can integrate application experiences while keeping traffic on private endpoints.</p>
+<p><strong>Official reference:</strong> <a href="https://docs.snowflake.com/en/release-notes/all-release-notes">Snowflake release notes</a></p>
+<h2>Snowflake Postgres</h2>
+<p>Snowflake Postgres continued evolving with operational improvements such as read replicas following authentication changes made on the leader instance.</p>
+<p><strong>Why it matters:</strong> Operational consistency across leader and replica configurations reduces manual administration for transactional workloads.</p>
+<p><strong>Official reference:</strong> <a href="https://docs.snowflake.com/en/release-notes/all-release-notes">Snowflake release notes</a></p>
+<p>---</p>
+<h1>9. Selected 2026 Timeline</h1>
+<p>This timeline highlights selected releases, not every weekly server update, driver, connector, model, or service release.</p>
+<table><tr><th>Date</th><th>Milestone</th><th>Status</th></tr>
+<table><tr><th>18 Aug 2026</th><th>Dynamic model routing announced for Cortex AI Gateway and Snowflake AI experiences</th><th>Announcement / availability varies by capability</th></tr>
+<table><tr><th>Oct 2026</th><th>Parquet Direct for querying lake Parquet in place</th><th>Preview</th></tr>
+<table><tr><th>Nov 2026</th><th>Trace analytics for Cortex AI Gateway</th><th>Preview</th></tr>
+<table><tr><th>1 Dec 2026</th><th>Temporary role grants to users</th><th>GA</th></tr>
+<table><tr><th>3 Dec 2026</th><th>DCM Projects declarative management of AI functions</th><th>GA</th></tr>
+<table><tr><th>4 Dec 2026</th><th>Optima Clustering automatic key selection</th><th>GA</th></tr>
+<table><tr><th>4 Dec 2026</th><th>Snowflake App Runtime in Native Apps</th><th>Preview</th></tr>
+<table><tr><th>7 Dec 2026</th><th>AI mode for sensitive data classification</th><th>GA</th></tr>
+<table><tr><th>8 Dec 2026</th><th>Cortex Agents for Slack</th><th>Preview</th></tr>
+<table><tr><th>8 Dec 2026</th><th>GPU_R4K for Snowpark Container Services on AWS</th><th>GA</th></tr>
+<table><tr><th>9 Dec 2026</th><th>Cortex Sense</th><th>Preview</th></tr>
+<table><tr><th>10 Dec 2026</th><th>AI_EXTRACT improvements</th><th>GA</th></tr>
+<table><tr><th>10 Dec 2026</th><th>Tag-based protection and tokenization policies</th><th>GA</th></tr>
+<table><tr><th>11 Dec 2026</th><th>Materialized virtual columns</th><th>GA</th></tr>
+<table><tr><th>11 Dec 2026</th><th>Composable and caller’s-rights semantic views</th><th>Preview</th></tr>
+<table><tr><th>14 Dec 2026</th><th>Adaptive RSS in CoCo</th><th>Preview</th></tr>
+<table><tr><th>14 Dec 2026</th><th>Streamlit embedding over private connectivity</th><th>GA</th></tr>
+<table><tr><th>15 Dec 2026</th><th>DeepSeek V4.1 Flash model in Cortex Inference</th><th>Preview</th></tr>
+<p><strong>Full source archive:</strong> <a href="https://docs.snowflake.com/en/release-notes/all-release-notes">Snowflake All Release Notes</a>  </p>
+<p><strong>Preview tracker:</strong> <a href="https://docs.snowflake.com/en/release-notes/preview-features">Snowflake Preview Features</a>  </p>
+<p><strong>Performance record:</strong> <a href="https://docs.snowflake.com/en/release-notes/performance-improvements-2026">2026 Performance Improvements</a></p>
+<p>---</p>
+<h1>10. What 2026 Means for Snowflake</h1>
+<p>The most important story of 2026 is the convergence of data, AI, business context, and governance.</p>
+<p>Snowflake’s platform direction increasingly connects:</p>
+<ul>
+<li>**Data foundations** — structured, semi-structured, open, and streaming data</li>
+<li>**Business context** — semantic views, metadata, dashboards, and governed definitions</li>
+<li>**AI capabilities** — models, functions, agents, and multimodal processing</li>
+<li>**Execution** — tools, workflows, applications, and agent actions</li>
+<li>**Control** — permissions, policies, observability, and consumption management</li>
+</ul>
+<p>This convergence creates new opportunities, but also raises the bar for enterprise architecture. Organizations need to design for trusted context, least-privilege access, evaluation, agent observability, and cost attribution from the beginning—not after AI workloads reach production.</p>
+<p>---</p>
+<h1>SSVI Year in Review: Five Platform Shifts</h1>
+<h2>1. AI is moving from answers to execution</h2>
+<p>The year’s clearest direction is the move from conversational AI toward agents that can work across data, context, tools, and business workflows. CoCo is positioned for data-team work; CoWork for knowledge workers; Cortex Agents provide application-oriented agent capabilities; and the Cortex AI Gateway adds a governed route to external tools and MCP integrations.</p>
+<p>The November Expedition announcement described recurring automations, background bots, shared skills, role-aware profiles, memory, and experiences embedded in Slack, spreadsheets, and mobile workflows. Some of these were GA, others public or private preview, and bots were described as private preview soon—so the headline direction should not be mistaken for a uniform GA product bundle. <a href="https://www.snowflake.com/en/news/press-releases/expedition-2026-coco-cowork/">Snowflake Expedition 2026 announcement</a></p>
+<p><strong>SSVI perspective:</strong> The unit of AI adoption is no longer just a prompt or model. It is an operational workflow with an owner, permissions, business context, evaluation, traceability, and a cost envelope.</p>
+<h2>2. Business context becomes a platform asset</h2>
+<p>Semantic views, semantic-view composition, context features, catalog metadata, and business definitions all point toward making enterprise meaning reusable instead of reconstructing it inside every dashboard, prompt, and agent.</p>
+<p>Composable semantic views entered preview in December. They can import logical tables, relationships, facts, dimensions, and metrics from other semantic views, allowing shared definitions to be authored once and reused. <a href="https://docs.snowflake.com/en/release-notes/2026/other/2026-12-11-semantic-views-composability-preview">Composable semantic views</a></p>
+<p><strong>SSVI perspective:</strong> Treat semantic models as governed data products. Version them, test them, document ownership, and define how changes propagate to dependent agents and reports.</p>
+<h2>3. Governance is being brought closer to the AI workflow</h2>
+<p>The year’s governance story includes tag-based protection policies, tokenization policies, AI-assisted sensitive-data classification, tool governance through Cortex AI Gateway, and caller’s-rights semantic views.</p>
+<p>Caller’s-rights semantic views entered preview in December. They preserve the semantic model but authorize access to underlying tables and functions as the querying role; masking and row-access policies continue to apply in either rights mode. <a href="https://docs.snowflake.com/en/user-guide/views-semantic/callers-rights">Caller’s-rights semantic views</a></p>
+<p><strong>SSVI perspective:</strong> Governance must be tested at the point where the agent or semantic layer executes—not only at the source table or user interface. The key question is whether a convenience layer widens access unintentionally.</p>
+<h2>4. Performance improvements increasingly shift work across the lifecycle</h2>
+<p>Materialized virtual columns, automatic clustering key selection, Dynamic Table improvements, and ongoing query-engine enhancements reflect a range of performance levers: compute at write time, optimize storage organization, improve refresh patterns, and reduce repeated query work.</p>
+<p>Materialized virtual columns became GA on December 11. They store expression results when rows are written, allowing queries to read stored values and use their statistics for pruning; the trade-off should be measured against write and storage overhead. <a href="https://docs.snowflake.com/en/release-notes/2026/other/2026-12-11-materialized-virtual-columns">Materialized virtual columns</a></p>
+<p><strong>SSVI perspective:</strong> Performance engineering is a workload-level decision. Benchmark the full lifecycle—ingest, refresh, query, storage, and maintenance—rather than comparing only one query’s runtime.</p>
+<h2>5. Consumption governance is becoming operational</h2>
+<p>Quota controls, anomaly monitoring, notification integrations, tagging, deployment-level cost attribution, and AI model routing help move cost governance from retrospective dashboards toward preventive controls and attribution.</p>
+<p><strong>SSVI perspective:</strong> Cost governance should answer four questions: who or what consumed credits, which business outcome it served, what guardrail applied, and what action follows an anomaly? A spend chart alone is not a governance operating model.</p>
+<p>---</p>
+<h1>Architecture &amp; Design Decisions: SSVI Field Guide</h1>
+<h2>A. Design a governed AI path</h2>
+<p>A production agent architecture should make the following layers explicit:</p>
+<p>1. <strong>Data foundation:</strong> curated and quality-checked tables, external/open data where appropriate, lineage and freshness signals.</p>
+<p>2. <strong>Business context:</strong> semantic views, approved definitions, metadata, domain instructions, and trusted examples.</p>
+<p>3. <strong>Agent reasoning:</strong> model selection, prompt/skill design, retrieval strategy, evaluation cases, and fallback behavior.</p>
+<p>4. <strong>Tool execution:</strong> narrowly scoped functions, MCP servers, integrations, and explicit write/action boundaries.</p>
+<p>5. <strong>Identity and policy:</strong> user or service identity, role inheritance, data policies, tool-level grants, and approval rules.</p>
+<p>6. <strong>Observability:</strong> trace, input/output references, tool calls, latency, failures, quality signals, and consumption.</p>
+<p>7. <strong>Lifecycle:</strong> source control, test environments, promotion controls, rollback, and periodic re-evaluation.</p>
+<p>Do not treat these as a Snowflake-specific checklist alone; they are SSVI implementation recommendations derived from the product direction and general enterprise architecture practice.</p>
+<h2>B. Choose semantic-view rights deliberately</h2>
+<table><tr><th>Model</th><th>Benefit</th><th>Risk / design consideration</th></tr>
+<table><tr><th>Owner’s rights (default)</th><th>Consumers can use a curated semantic view without direct privileges on every base table</th><th>The view owner’s privileges determine underlying access; verify it does not expose more than intended</th></tr>
+<table><tr><th>Caller’s rights (preview in Dec. 2026)</th><th>The caller must have access to underlying objects; reduces privilege widening through the semantic layer</th><th>More role grants and testing complexity; consumers may see different results based on their object access</th></tr>
+<p>Snowflake documents that data-level masking and row-access policies remain enforced in both modes. <a href="https://docs.snowflake.com/en/user-guide/views-semantic/callers-rights">Official documentation</a></p>
+<h2>C. Reuse business definitions with composable semantic views</h2>
+<p>Composable semantic views enable a shared base layer for entities such as customer, account, product, calendar, or geography, with domain-specific views importing selected definitions and adding local metrics. The feature was in preview at the editorial cut-off.</p>
+<p>Implementation guardrails:</p>
+<ul>
+<li>establish an owner and change process for shared definitions;</li>
+<li>avoid circular imports;</li>
+<li>review dependencies when source definitions change;</li>
+<li>test downstream semantic views and agent answers after changes;</li>
+<li>select only the facts, dimensions, and metrics each consumer needs.</li>
+</ul>
+<p><a href="https://docs.snowflake.com/en/user-guide/views-semantic/composable-semantic-views">Snowflake documentation</a></p>
+<h2>D. Evaluate materialization by total cost</h2>
+<p>Materialized virtual columns can trade write-time work and storage for faster reads and better pruning. Test:</p>
+<ul>
+<li>expression cost and frequency;</li>
+<li>read-to-write ratio;</li>
+<li>incremental ingestion and historical file behavior;</li>
+<li>storage impact;</li>
+<li>query performance and credit consumption;</li>
+<li>whether existing workload optimization already addresses the bottleneck.</li>
+</ul>
+<p>Do not assume a materialized expression is automatically cheaper for every table or workload.</p>
+<h2>E. Treat open data and interoperability as architecture choices</h2>
+<p>Developments around Iceberg, Delta Direct tables, OneLake, data sharing, and cross-platform integrations broaden the options for where data is stored and how it is consumed. The design question is not simply “can Snowflake read it?” but:</p>
+<ul>
+<li>who owns the source and its lifecycle;</li>
+<li>which engine is authoritative for writes;</li>
+<li>what refresh/consistency model applies;</li>
+<li>where governance and identity are enforced;</li>
+<li>how failure, recovery, and cost are measured;</li>
+<li>whether the integration is GA, preview, or region-limited.</li>
+</ul>
+<p>---</p>
+<h1>Governance &amp; Security: From Policies to Agent Actions</h1>
+<p>A mature Snowflake governance design should connect data classification and protection to the actions agents can take.</p>
+<h2>Policy building blocks</h2>
+<ul>
+<li>**Classification:** discover sensitive data and maintain labels with accountable review.</li>
+<li>**Tag-based policy assignment:** attach policies to governed tags so protection can follow objects as tags are applied.</li>
+<li>**Tokenization:** transform sensitive values during ingestion so originals are not written to the protected table.</li>
+<li>**Row, masking, projection, aggregation, and join controls:** enforce data-level boundaries appropriate to the use case.</li>
+<li>**Identity-aware semantic access:** choose owner’s or caller’s rights based on the exposure model.</li>
+<li>**Tool governance:** manage which MCP servers and tools users and agents may reach, and log tool use.</li>
+<li>**Operational controls:** monitor policy violations, role changes, sensitive-data access, and unexpected agent actions.</li>
+</ul>
+<p>December 2026 release notes list tag-based protection policies and tokenization policies as GA, and AI mode for sensitive-data classification as GA. Verify edition, region, and implementation details in the linked release note before rollout. <a href="https://docs.snowflake.com/en/release-notes/all-release-notes">Snowflake release archive</a></p>
+<h2>Agent security review questions</h2>
+<p>1. Does the agent act with the end user’s identity, a service identity, or a delegated token?</p>
+<p>2. Are read and write tools separated?</p>
+<p>3. Is every tool scoped to a minimal role and resource set?</p>
+<p>4. Can an agent infer sensitive facts through joins, aggregates, or repeated queries?</p>
+<p>5. Are tool arguments and outputs logged without unnecessarily storing sensitive payloads?</p>
+<p>6. Is human approval required for external communication, irreversible changes, or high-impact decisions?</p>
+<p>7. Can administrators disable an integration or revoke access quickly?</p>
+<p>8. Are evaluation cases designed to test policy boundaries and prompt injection?</p>
+<p>---</p>
+<h1>Performance, Cost &amp; FinOps</h1>
+<h2>Cost controls should work at three levels</h2>
+<p><strong>Prevent:</strong> warehouse sizing and auto-suspend, budgets, quotas, model routing, workload isolation, and explicit action limits.</p>
+<p><strong>Detect:</strong> anomaly monitors, query and task history, tagging, deployment-level attribution, usage dashboards, and alerts.</p>
+<p><strong>Respond:</strong> stop or suspend runaway workloads, adjust limits, route tasks to lower-cost models, investigate regressions, and record corrective actions.</p>
+<h2>Measure outcomes, not only credits</h2>
+<p>A useful operating dashboard should pair:</p>
+<ul>
+<li>credits or dollars consumed;</li>
+<li>workload / team / product owner;</li>
+<li>business purpose and outcome;</li>
+<li>service quality or answer accuracy;</li>
+<li>latency and throughput;</li>
+<li>data freshness and failure rates;</li>
+<li>guardrail breaches and human review rate.</li>
+</ul>
+<p>For AI, track cost per evaluated successful task or trusted business outcome—not just cost per token or per query. That metric requires a defined quality bar and a repeatable evaluation set.</p>
+<h2>Performance engineering checklist</h2>
+<ul>
+<li>Establish a baseline before changing clustering, materialization, refresh mode, or warehouse size.</li>
+<li>Test representative workloads and data distributions.</li>
+<li>Compare credits, wall-clock time, concurrency, freshness, and storage.</li>
+<li>Include ingestion and maintenance cost in the test.</li>
+<li>Document preview dependencies and fallback plans.</li>
+<li>Re-run tests after major data-shape, semantic, or agent changes.</li>
+</ul>
+<p>---</p>
+<h1>Build, Deploy &amp; Operate: A Practical Enterprise Adoption Sequence</h1>
+<h2>Phase 1 — Discover and classify</h2>
+<p>Inventory workloads, data products, user groups, integrations, and business definitions. Classify the proposed agent’s actions as read-only, reversible write, or high-impact write.</p>
+<h2>Phase 2 — Build the governed foundation</h2>
+<p>Define source-of-truth tables, data quality checks, semantic definitions, classification tags, access roles, and approved tool endpoints.</p>
+<h2>Phase 3 — Prototype with representative evaluation</h2>
+<p>Use realistic tasks, positive and negative access cases, expected outputs, and failure cases. Measure accuracy, groundedness, latency, cost, and policy compliance.</p>
+<h2>Phase 4 — Engineer the workflow</h2>
+<p>Separate planning from execution; limit tool permissions; add validation, retries, idempotency, approval gates, and audit history. Make the workflow understandable to operators.</p>
+<h2>Phase 5 — Promote through controlled environments</h2>
+<p>Version code, prompts, skills, semantic definitions, and configuration. Test in DEV, validate in TEST, promote with approvals, and maintain rollback paths. Treat model changes and tool changes as release events.</p>
+<h2>Phase 6 — Operate and improve</h2>
+<p>Monitor run history, tool calls, cost, quality, and incidents. Re-evaluate after data, model, semantic, or policy changes. Review preview features separately from production-supported capabilities.</p>
+<p>---</p>
+<h1>SSVI Enterprise Readiness Checklist</h1>
+<ul>
+<li>[ ] Business owner and technical owner assigned</li>
+<li>[ ] Product lifecycle status and regional availability checked</li>
+<li>[ ] Data sources, freshness, and lineage documented</li>
+<li>[ ] Semantic definitions reviewed and versioned</li>
+<li>[ ] Least-privilege roles and delegated identity tested</li>
+<li>[ ] Sensitive-data policies and tags applied</li>
+<li>[ ] Agent tools allowlisted and scoped</li>
+<li>[ ] Read-only and write actions separated</li>
+<li>[ ] Human approval defined for high-impact actions</li>
+<li>[ ] Prompt-injection and policy-boundary evaluation included</li>
+<li>[ ] Accuracy, latency, and cost baselines established</li>
+<li>[ ] Logs and observability available to operations</li>
+<li>[ ] DEV/TEST/PROD promotion and rollback defined</li>
+<li>[ ] Preview dependencies and exit strategy documented</li>
+<li>[ ] Ongoing owner for model, skills, semantic context, and policy updates</li>
+</ul>
+<p>---</p>
+<h1>Release Catalogue: 2026 Selected Developments</h1>
+<p>The accompanying catalogue contains 81 captured entries from the Snowflake 2026 release archive, spanning SQL, performance, data engineering, open data, governance, AI, application development, and cost controls. It is a curated selection, not a claim that every server, client, connector, driver, library, or regional release has been inventoried. Snowflake’s archive distinguishes weekly server releases, feature updates, and client/driver/library/connector releases; readers should use the archive filters for a complete operational change history.</p>
+<table><tr><th>Date</th><th>Change</th><th>Status</th><th>Area</th><th>Short description</th><th>Source</th><th>SSVI note</th></tr>
+<table><tr><th>2026-01-12</th><th>Search optimization: structured data types</th><th>GA / release feature</th><th>SQL &amp; performance</th><th>Search optimization extended to structured data types.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-01-19</th><th>Retrieve bind variable values</th><th>GA</th><th>SQL &amp; developer experience</th><th>SQL support to retrieve bind variable values.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-01-26</th><th>Microsoft Fabric OneLake support</th><th>GA</th><th>Data interoperability</th><th>Snowflake added support for Microsoft Fabric OneLake in data loading/unloading workflows.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-02-02</th><th>Owner’s rights contexts: INFORMATION_SCHEMA, SHOW, DESCRIBE</th><th>Release update</th><th>Extensibility &amp; security</th><th>Expanded what owner’s-rights contexts can access and use.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-02-16</th><th>SAML2 federated authentication metadata URL</th><th>Release update</th><th>Security &amp; identity</th><th>SAML2 federated authentication added support for metadata URL.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-02-16</th><th>Tri-Secret Secure for secure share area accounts</th><th>Release update</th><th>Security &amp; encryption</th><th>Tri-Secret Secure extended to secure share area accounts.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-02-23</th><th>Iceberg partitioned writes with hierarchical paths</th><th>Preview</th><th>Open data &amp; Iceberg</th><th>Apache Iceberg tables added preview support for partitioned writes using hierarchical paths.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-03-02</th><th>Apache Iceberg fixed(L) data type support</th><th>Release update</th><th>Open data &amp; Iceberg</th><th>Iceberg tables added support for fixed-length data type.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-03-08</th><th>Business Continuity and Disaster Recovery for listings</th><th>Release update</th><th>Sharing &amp; continuity</th><th>BCDR capabilities expanded to listings.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-03-17</th><th>SnowGit and directory/root stage imports</th><th>Release update</th><th>Developer platform</th><th>Snowflake supports directory, root stage, and SnowGit imports.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-03-22</th><th>Batch Cortex Search</th><th>Preview</th><th>Cortex AI &amp; search</th><th>Batch processing capability for Cortex Search introduced in preview.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-04-03</th><th>CHECK constraints for standard tables</th><th>GA</th><th>SQL &amp; data quality</th><th>CHECK constraints became available for standard tables.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-04-03</th><th>Dynamic table refresh boundaries</th><th>Release update</th><th>Data engineering</th><th>New refresh boundary capabilities for Dynamic Tables.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-04-20</th><th>Schema-level data metric functions</th><th>GA</th><th>Governance &amp; data quality</th><th>Schema-level data metric functions reached GA.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-04-20</th><th>Dynamic Tables: expanded outer join support</th><th>Release update</th><th>Data engineering</th><th>Dynamic Tables expanded supported outer join patterns.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-04-24</th><th>Programmatic access token role restrictions</th><th>Release update</th><th>Security &amp; identity</th><th>Programmatic access tokens gained role restrictions and blocked-role controls.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-04-24</th><th>COUNT DISTINCT in window functions</th><th>GA</th><th>SQL &amp; analytics</th><th>COUNT with DISTINCT support in window functions reached GA.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-05-04</th><th>Apply data quality checks by group</th><th>GA</th><th>Governance &amp; data quality</th><th>Data quality checks can be applied by group.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-05-08</th><th>Openflow BYOC per-runtime cost attribution</th><th>Release update</th><th>Data integration &amp; cost</th><th>Account Usage views gained per-runtime cost attribution for Openflow BYOC.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-05-15</th><th>Procedure-scoped temporary table syntax</th><th>Release update</th><th>SQL &amp; developer experience</th><th>Stored procedures gained new syntax for procedure-scoped temporary tables.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-05-22</th><th>Virtual columns</th><th>GA</th><th>SQL &amp; performance</th><th>Virtual columns reached GA.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-06-06</th><th>ICEBERG_MERGE_ON_READ_BEHAVIOR parameter</th><th>GA</th><th>Open data &amp; Iceberg</th><th>New parameter controls merge-on-read behavior for Apache Iceberg tables.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-06-12</th><th>Data metric function FILTER clause</th><th>GA</th><th>Governance &amp; data quality</th><th>FILTER clause for data metric functions reached GA.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-06-20</th><th>Dynamic Tables on Delta Direct tables</th><th>GA</th><th>Data engineering &amp; open data</th><th>Dynamic Tables supported on Delta Direct tables.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-06-20</th><th>Insert-only streams on Delta Direct tables</th><th>GA</th><th>Data engineering &amp; open data</th><th>Insert-only streams supported on Delta Direct tables.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-07-09</th><th>Per-user quotas</th><th>Preview</th><th>Cost management</th><th>Per-user quota controls introduced in preview.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-07-09</th><th>Semantic view materializations</th><th>Public Preview</th><th>Semantic layer &amp; AI</th><th>Semantic view materializations introduced in public preview.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-07-17</th><th>UUID and DECFLOAT in VARIANT and structured types</th><th>Release update</th><th>SQL &amp; data types</th><th>VARIANT and structured types added support for UUID and DECFLOAT values.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-07-17</th><th>Java 21 support for Snowpark</th><th>Preview</th><th>Developer platform</th><th>Java 21 support for Snowpark introduced in preview.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-07-24</th><th>Notification integrations for cost anomaly alerts</th><th>GA</th><th>Cost management &amp; observability</th><th>Cost anomaly alert notification integrations reached GA.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-08-02</th><th>CREATE OR ALTER DYNAMIC TABLE</th><th>GA</th><th>Data engineering &amp; DevOps</th><th>CREATE OR ALTER support for Dynamic Tables reached GA.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-08-15</th><th>Per-user quotas</th><th>GA</th><th>Cost management</th><th>Per-user quota controls reached GA.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-08-15</th><th>Cost anomaly monitors</th><th>Preview</th><th>Cost management &amp; observability</th><th>Cost anomaly monitors introduced in preview.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-09-05</th><th>PERIOD data type</th><th>GA</th><th>SQL &amp; data types</th><th>PERIOD data type reached GA.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-09-24</th><th>ACCOUNT_USAGE.STREAMS view</th><th>Release update</th><th>Observability &amp; metadata</th><th>New ACCOUNT_USAGE.STREAMS view added to account usage metadata.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-10-03</th><th>Schema-level data metric functions exclude transient tables</th><th>Release update</th><th>Governance &amp; data quality</th><th>Schema-level data metric functions added an option to exclude transient tables.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-10-17</th><th>IPADDRESS data type</th><th>Preview</th><th>SQL &amp; data types</th><th>IPADDRESS data type introduced in preview.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-10-31</th><th>IPADDRESS data type</th><th>GA</th><th>SQL &amp; data types</th><th>IPADDRESS data type reached GA.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-10-31</th><th>CoCo Admin in Snowsight</th><th>Preview</th><th>AI developer platform &amp; administration</th><th>CoCo administration experience introduced in Snowsight preview.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-11-11</th><th>Override per-user quota limits for specific users</th><th>GA</th><th>Cost management</th><th>Administrators can override per-user quota limits for selected users.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-11-18</th><th>Cortex Agent SDK</th><th>GA</th><th>AI agents &amp; developer platform</th><th>Cortex Agent SDK reached GA.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-11-18</th><th>Retrieve Cortex Search</th><th>GA</th><th>Cortex AI &amp; search</th><th>Retrieve Cortex Search capability reached GA.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-11-18</th><th>Spark Monitoring UI</th><th>GA</th><th>Data engineering &amp; observability</th><th>Spark Monitoring UI reached GA.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-11-18</th><th>Schema detection and evolution for structured types</th><th>GA</th><th>Data engineering &amp; data types</th><th>Schema detection and evolution for structured types reached GA.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-11-19</th><th>AI Governance</th><th>Preview</th><th>AI governance &amp; security</th><th>AI Governance entered preview.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-11-19</th><th>Code Bundles</th><th>GA</th><th>Developer platform &amp; deployment</th><th>Code Bundles reached GA.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-11-20</th><th>AI_COMPLETE supports Twelve Labs Pegasus 1.5</th><th>GA</th><th>Multimodal AI</th><th>AI_COMPLETE added Twelve Labs Pegasus 1.5 support at GA.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-11-20</th><th>AI_EXTRACT accuracy improvements</th><th>Preview</th><th>Document AI</th><th>AI_EXTRACT accuracy improvements introduced in preview before GA in December.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-11-20</th><th>AUTO refresh mode resolves to ADAPTIVE for Dynamic Tables</th><th>Release update</th><th>Data engineering</th><th>AUTO refresh mode for Dynamic Tables resolves to ADAPTIVE.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-11-20</th><th>DELETING WHERE in SQL and Dynamic Tables</th><th>Release update</th><th>SQL &amp; data engineering</th><th>Selective data replacement simplified with DELETING WHERE in SQL and custom incrementalization for Dynamic Tables.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-11-20</th><th>Postgres access roles for token authentication</th><th>GA</th><th>Snowflake Postgres &amp; security</th><th>Postgres access roles for token authentication reached GA.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-11-20</th><th>Container runtime for Streamlit apps in Native Apps</th><th>GA</th><th>Applications &amp; developer platform</th><th>Container runtime for Streamlit apps in Snowflake Native Apps reached GA.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-11-23</th><th>Multiple tag-based row access policies</th><th>Preview</th><th>Governance &amp; security</th><th>Support for multiple tag-based row access policies entered preview.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-11-24</th><th>Inline DCM</th><th>Preview</th><th>Developer platform &amp; deployment</th><th>Inline DCM entered preview.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-11-25</th><th>Native Apps with containers support FedRAMP on Azure</th><th>GA</th><th>Applications &amp; regulated cloud</th><th>Snowflake Native Apps with containers gained FedRAMP support on Azure.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-11-26</th><th>Map charts in Workspaces</th><th>Preview</th><th>Analytics &amp; visualization</th><th>Map charts in Workspaces introduced in preview.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-11-30</th><th>Orphan file deletion for Snowflake-managed Iceberg tables</th><th>Preview</th><th>Open data &amp; Iceberg</th><th>Orphan file deletion for Snowflake-managed Apache Iceberg tables introduced in preview.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-12-01</th><th>Temporary role grants to users</th><th>GA</th><th>Security &amp; identity</th><th>Time-limited temporary role grants reached GA.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-12-03</th><th>Semantic View Autopilot imports Looker explores</th><th>Preview</th><th>Semantic layer &amp; BI interoperability</th><th>Import Looker explores from Horizon Catalog connectors introduced in preview.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-12-03</th><th>Data Movement Policy Events scanner in Trust Center</th><th>GA</th><th>Governance &amp; security</th><th>Trust Center scanner detects users who ran data movement operations that violated data movement policies.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-12-03</th><th>Declarative AI function management in DCM Projects</th><th>GA</th><th>AI developer platform &amp; deployment</th><th>DEFINE AI FUNCTION in DCM Projects enables declarative management of user-defined AI functions.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-12-04</th><th>Optima Clustering automatic clustering key selection</th><th>GA</th><th>Performance &amp; optimization</th><th>Automatic clustering key selection reached GA.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-12-04</th><th>Faster SCD Type 2 pipelines with Dynamic Tables</th><th>Release update</th><th>Data engineering &amp; performance</th><th>Dynamic Table improvements accelerate supported SCD Type 2 pipeline patterns.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-12-04</th><th>Snowflake App Runtime in Native Apps</th><th>Preview</th><th>Applications &amp; developer platform</th><th>Providers can package a serverless Snowflake App Runtime app as a Native App default UI.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-12-07</th><th>AI mode for sensitive data classification</th><th>GA</th><th>Governance &amp; security</th><th>AI mode for sensitive data classification reached GA, with AWS and Azure model support noted in release.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-12-08</th><th>Cortex Agents for Slack</th><th>Preview</th><th>AI agents &amp; integrations</th><th>Cortex Agents for Slack entered preview.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-12-08</th><th>Tools for Cortex AI Gateway</th><th>GA; client integrations Preview</th><th>AI agents &amp; tool governance</th><th>MCP-based business tools integration reached GA; integrations with CoCo and Cortex Agents including CoWork are preview.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-12-08</th><th>Snowpark Container Services GPU_R4K</th><th>GA</th><th>AI infrastructure &amp; compute</th><th>New GPU_R4K instance family reached GA on AWS for model serving, inference, fine-tuning, and embeddings.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-12-09</th><th>Cortex Sense</th><th>Preview</th><th>Enterprise context &amp; AI</th><th>Cortex Sense introduced a context layer drawing on semantic views, query history, dbt models, dashboards, and documentation.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-12-09</th><th>Join policies</th><th>GA</th><th>Governance &amp; security</th><th>Join policies reached GA.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-12-09</th><th>Openflow deployment tagging and tag-based budgets</th><th>GA</th><th>Data integration &amp; cost</th><th>Openflow deployments gained tagging and tag-based budget capabilities.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-12-10</th><th>AI_EXTRACT accuracy improvements</th><th>GA</th><th>Document AI</th><th>November preview accuracy improvements became generally available.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-12-10</th><th>Tag-based data protection policies</th><th>GA</th><th>Governance &amp; security</th><th>Tag-based aggregation, row access, projection, and join policy support reached GA.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-12-10</th><th>Tokenization policies</th><th>GA</th><th>Governance &amp; security</th><th>Tokenization during ingestion can keep original sensitive values out of protected tables.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-12-11</th><th>Materialized virtual columns</th><th>GA</th><th>SQL &amp; performance</th><th>Expression values are stored when rows are written so queries can read materialized results.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-12-11</th><th>Composable semantic views</th><th>Preview</th><th>Semantic layer &amp; AI</th><th>Semantic views can import logical tables, relationships, facts, dimensions, and metrics from other semantic views.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-12-11</th><th>Caller’s-rights semantic views</th><th>Preview</th><th>Semantic layer &amp; security</th><th>Semantic views can authorize access to underlying tables and functions as the querying role.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-12-11</th><th>Implicit user memory in Snowflake CoWork</th><th>Preview</th><th>AI agents &amp; personalization</th><th>CoWork agents can learn durable user preferences and context from conversations, with private user memories.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-12-14</th><th>Embedding Streamlit in Snowflake apps over private connectivity</th><th>GA</th><th>Applications &amp; private connectivity</th><th>Streamlit apps can be embedded in external pages using private endpoints.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-12-14</th><th>Adaptive RSS in Snowflake CoCo</th><th>Preview</th><th>AI developer platform</th><th>Adaptive RSS entered preview in CoCo Snowsight; support in CoCo mode, Desktop, and CLI was listed as coming soon.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<table><tr><th>2026-12-15</th><th>DeepSeek V4.1 Flash 1214 model</th><th>Preview</th><th>Cortex model ecosystem</th><th>Model added to Cortex Inference public preview.</th><th>[Release archive](https://docs.snowflake.com/en/release-notes/new-features-2026)</th><th>Review implementation fit, lifecycle status, and regional availability before adoption.</th></tr>
+<p>---</p>
+<h1>December 2026: Late-Year Signals</h1>
+<p>December’s final releases reinforce several yearbook themes:</p>
+<ul>
+<li>**Agent governance and execution:** Tools for Cortex AI Gateway reached GA while integrations with CoCo and Cortex Agents, including CoWork, were in preview. The announcement describes MCP tool access controls and administrator governance. [Release note](https://docs.snowflake.com/en/release-notes/all-release-notes)</li>
+<li>**Semantic layer reuse and access:** Composable semantic views and caller’s-rights semantic views entered preview, creating new design options for reusable business definitions and underlying data authorization. [Composable views](https://docs.snowflake.com/en/user-guide/views-semantic/composable-semantic-views) · [Caller’s rights](https://docs.snowflake.com/en/user-guide/views-semantic/callers-rights)</li>
+<li>**Query optimization:** Materialized virtual columns became GA, shifting expression computation toward write time and making stored values/statistics available to queries. [Release note](https://docs.snowflake.com/en/release-notes/2026/other/2026-12-11-materialized-virtual-columns)</li>
+<li>**Data protection:** Tag-based data protection policies and tokenization policies reached GA; AI mode for sensitive-data classification also reached GA. [Release archive](https://docs.snowflake.com/en/release-notes/all-release-notes)</li>
+<li>**Agent experience:** CoCo/CoWork announcements emphasize recurring automations, memory, profiles, sharing, and working across everyday tools—but the announcement spans multiple lifecycle states, which should be checked feature by feature. [Expedition announcement](https://www.snowflake.com/en/news/press-releases/expedition-2026-coco-cowork/)</li>
+</ul>
+<p>---</p>
+<h1>Sources &amp; Editorial Method</h1>
+<h2>Primary sources</h2>
+<ul>
+<li>[Snowflake All Release Notes](https://docs.snowflake.com/en/release-notes/all-release-notes)</li>
+<li>[Snowflake 2026 server releases and feature updates](https://docs.snowflake.com/en/release-notes/new-features-2026)</li>
+<li>[Snowflake 2026 feature releases](https://docs.snowflake.com/en/release-notes/feature-releases-2026)</li>
+<li>[Snowflake Expedition 2026: CoCo and CoWork](https://www.snowflake.com/en/news/press-releases/expedition-2026-coco-cowork/)</li>
+<li>[Caller’s-rights semantic views](https://docs.snowflake.com/en/user-guide/views-semantic/callers-rights)</li>
+<li>[Composable semantic views](https://docs.snowflake.com/en/user-guide/views-semantic/composable-semantic-views)</li>
+<li>[Materialized virtual columns](https://docs.snowflake.com/en/release-notes/2026/other/2026-12-11-materialized-virtual-columns)</li>
+</ul>
+<h2>Editorial method</h2>
+<p>This yearbook combines selected release-note summaries with SSVI’s architecture and enterprise implementation commentary. Product statements are attributed to Snowflake documentation or announcements. SSVI perspectives, checklists, and design recommendations are editorial interpretation and should be validated against each organization’s requirements.</p>
+<h2>Scope and accuracy statement</h2>
+<p><strong>Editorial cut-off: 25 December 2026.</strong> This edition is a substantial curated yearbook and selected release catalogue. It is not an exhaustive line-by-line audit of every Snowflake server release, client, driver, connector, library, account-specific rollout, or regional availability. Product status can change after publication. Confirm current status and applicable cloud, region, edition, and account constraints in official Snowflake documentation before implementation.</p>
+<h2>Publication and disclaimer</h2>
+<p>Snowflake Yearbook 2026 is an independent publication authored and published by Snowflake Simplified (SSVI). Snowflake and its product names are referenced for descriptive and educational purposes. This publication is not affiliated with, endorsed by, or officially published by Snowflake Inc.</p>
+<p><strong>Publisher:</strong> Snowflake Simplified (SSVI)  </p>
+<p><strong>Edition:</strong> 2026  </p>
+<p><strong>Editorial cut-off:</strong> 25 December 2026  </p>
+<p><strong>Primary source archive:</strong> <a href="https://docs.snowflake.com/en/release-notes/all-release-notes">Snowflake All Release Notes</a></p>
+<p>*Snowflake Yearbook 2026 · An independent publication by Snowflake Simplified (SSVI) · Not affiliated with or endorsed by Snowflake Inc.*</p></body></html>
