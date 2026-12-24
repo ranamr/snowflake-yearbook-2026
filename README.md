@@ -1,4 +1,4 @@
-# Snowflake Yearbook 2026 — Snowflake Simplified (SSVI)
+# Snowflake Yearbook 2026 — Snowflake Simplified 
 
 An independent, curated yearbook of Snowflake's 2026 data, AI, engineering, governance, and platform evolution.
 
