@@ -1,46 +1,53 @@
 # Snowflake Yearbook 2026
-## The Annual Record of Snowflake's Data, AI & Platform Evolution
 
-**An independent publication by Snowflake Simplified (SSVI)** · **Edition 2026** · **Research cut-off: 25 December 2026**
+### An independent annual reference by Snowflake Simplified (SSVI)
 
-> One year. One platform. Simplified explanations, architecture implications, enterprise patterns, and an independent view of what Snowflake’s changes mean.
+**Research cut-off:** 25 December 2026
+
+A curated record of Snowflake's 2026 evolution, written through the Snowflake Simplified (SSVI) lens: explain the change clearly, identify the architectural decision it creates, show the enterprise implications, and separate product facts from independent analysis.
+
+The Yearbook is not simply a feature list. It connects release developments to practical questions architects, engineers, platform owners, and leaders need to answer.
+
+---
 
 ## Read the Yearbook
 
-- [Read the Yearbook online](docs/yearbook.html)
-- [Explore the 2026 release catalogue (CSV)](data/release-catalogue.csv)
-- [Download the release catalogue (Excel)](data/release-catalogue.xlsx)
-- [Read the editorial themes and enterprise implications](research/editorial-themes.html)
-- [Research methodology, status definitions, and source archive](SOURCES.html)
+- [Read the Yearbook online](yearbook)
+- [Explore the 2026 release catalogue (CSV)](release-catalogue.csv)
+- [Download the release catalogue (Excel)](release-catalogue.xlsx)
+- [Read the editorial themes and enterprise implications](editorial-themes)
+- [Research methodology, status definitions, and source archive](SOURCES)
 
-## The year in one sentence
+---
 
-Snowflake's 2026 product story increasingly connects governed data, AI agents, semantic business context, platform operations, and developer workflows—moving the conversation from “what features are available?” to “how can enterprises build, control, and operate AI-enabled data systems?”
+## The Snowflake Simplified perspective
 
-## SSVI themes woven through the Yearbook
+The Yearbook is organised around practical enterprise themes:
 
-- **What’s New, Simplified** — clear explanations of meaningful product changes.
-- **Architecture & Design Decisions** — what changed and when a capability may fit.
-- **Enterprise Patterns** — implementation approaches and system-level implications.
-- **Governance & Security** — trust, access, policy, and operational controls.
-- **AI & Cortex** — agents, semantic context, AI development, and enterprise adoption.
-- **Performance & Cost Optimisation** — efficiency, workload choices, and consumption management.
-- **Build & Deploy** — repeatable development, automation, and production readiness.
-- **The SSVI Perspective** — independent analysis, maturity, trade-offs, and questions to ask.
+1. What's New, Simplified
+2. Architecture & Design Decisions
+3. Enterprise Patterns
+4. Governance & Security
+5. AI & Cortex
+6. Performance & Cost Optimisation
+7. Build & Deploy
+8. The SSVI Perspective
 
-## Ten product themes to watch
+The goal is to help readers move beyond feature awareness towards better architecture, implementation, governance, and operating decisions.
 
-1. AI agents move toward governed execution.
-2. AI governance and consumption control become platform concerns.
-3. The semantic layer becomes reusable business context for AI and BI.
-4. Data governance expands from discovery to policy operations.
-5. Apache Iceberg interoperability matures.
-6. Data engineering becomes more declarative and resilient.
-7. Developer workflows move toward definitions and repeatable deployment.
-8. Performance and cost controls become more automated.
-9. Snowflake expands into application and operational workloads.
-10. Enterprise operations become more integrated.
+---
 
-> **Editorial note:** This is an independent, curated yearbook—not a complete inventory of every 2026 release and not an official Snowflake publication. Release status, regional availability, edition requirements, and production suitability must be checked against the linked official documentation.
+## Independence and attribution
 
-[Read the full Yearbook →](docs/yearbook.html)
+This is an independent publication by Snowflake Simplified (SSVI). It is not an official Snowflake publication and is not endorsed by Snowflake Inc.
+
+Product descriptions and release status are based on publicly available Snowflake documentation and announcements. Editorial commentary and enterprise implications represent independent analysis.
+
+## Sources
+
+- [Snowflake All Release Notes](https://docs.snowflake.com/en/release-notes/all-release-notes)
+- [Snowflake 2026 Feature Releases](https://docs.snowflake.com/en/release-notes/new-features-2026)
+
+---
+
+**Snowflake Yearbook 2026 | Snowflake Simplified (SSVI)**
